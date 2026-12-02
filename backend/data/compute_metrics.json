@@ -1,0 +1,42 @@
+[
+  {
+    "resource_id": "gcp-vm-api-01",
+    "name": "api-production-vm",
+    "region": "southamerica-east1",
+    "machine_type": "e2-standard-4",
+    "cpu_average": 18.4,
+    "cpu_p95": 42.1,
+    "memory_average": 48.2,
+    "monthly_cost_usd": 112.0
+  },
+  {
+    "resource_id": "gcp-vm-worker-02",
+    "name": "worker-batch-02",
+    "region": "us-central1",
+    "machine_type": "e2-standard-2",
+    "cpu_average": 87.3,
+    "cpu_p95": 96.5,
+    "memory_average": 91.0,
+    "monthly_cost_usd": 79.0
+  },
+  {
+    "resource_id": "gcp-sql-main",
+    "name": "cloud-sql-main",
+    "region": "southamerica-east1",
+    "machine_type": "db-custom-4-16384",
+    "cpu_average": 52.0,
+    "cpu_p95": 76.2,
+    "memory_average": 68.5,
+    "monthly_cost_usd": 186.0
+  },
+  {
+    "resource_id": "gcp-vm-dev-03",
+    "name": "dev-environment",
+    "region": "us-central1",
+    "machine_type": "e2-standard-4",
+    "cpu_average": 12.5,
+    "cpu_p95": 28.0,
+    "memory_average": 34.0,
+    "monthly_cost_usd": 94.0
+  }
+]

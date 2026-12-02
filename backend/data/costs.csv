@@ -1,0 +1,1441 @@
+date,provider,project,service,cost_usd
+2026-06-04,aws,Core Platform,EC2,49.52
+2026-06-04,aws,Data Warehouse,RDS,56.48
+2026-06-04,aws,Observability,CloudWatch,21.15
+2026-06-04,aws,ML Pipeline,S3,31.02
+2026-06-04,gcp,Web Platform,Compute Engine,44.41
+2026-06-04,gcp,Analytics,BigQuery,47.04
+2026-06-04,gcp,Compute Cluster,GKE,48.47
+2026-06-04,gcp,Storage,Cloud Storage,17.86
+2026-06-05,aws,Core Platform,EC2,46.84
+2026-06-05,aws,Data Warehouse,RDS,54.73
+2026-06-05,aws,Observability,CloudWatch,20.76
+2026-06-05,aws,ML Pipeline,S3,31.07
+2026-06-05,gcp,Web Platform,Compute Engine,44.38
+2026-06-05,gcp,Analytics,BigQuery,49.91
+2026-06-05,gcp,Compute Cluster,GKE,43.36
+2026-06-05,gcp,Storage,Cloud Storage,16.54
+2026-06-06,aws,Core Platform,EC2,46.62
+2026-06-06,aws,Data Warehouse,RDS,57.67
+2026-06-06,aws,Observability,CloudWatch,20.44
+2026-06-06,aws,ML Pipeline,S3,29.16
+2026-06-06,gcp,Web Platform,Compute Engine,42.53
+2026-06-06,gcp,Analytics,BigQuery,43.90
+2026-06-06,gcp,Compute Cluster,GKE,44.48
+2026-06-06,gcp,Storage,Cloud Storage,18.57
+2026-06-07,aws,Core Platform,EC2,48.84
+2026-06-07,aws,Data Warehouse,RDS,53.47
+2026-06-07,aws,Observability,CloudWatch,21.69
+2026-06-07,aws,ML Pipeline,S3,31.35
+2026-06-07,gcp,Web Platform,Compute Engine,43.50
+2026-06-07,gcp,Analytics,BigQuery,45.97
+2026-06-07,gcp,Compute Cluster,GKE,48.90
+2026-06-07,gcp,Storage,Cloud Storage,17.05
+2026-06-08,aws,Core Platform,EC2,39.89
+2026-06-08,aws,Data Warehouse,RDS,54.60
+2026-06-08,aws,Observability,CloudWatch,20.92
+2026-06-08,aws,ML Pipeline,S3,34.20
+2026-06-08,gcp,Web Platform,Compute Engine,44.93
+2026-06-08,gcp,Analytics,BigQuery,47.74
+2026-06-08,gcp,Compute Cluster,GKE,52.28
+2026-06-08,gcp,Storage,Cloud Storage,18.54
+2026-06-09,aws,Core Platform,EC2,49.66
+2026-06-09,aws,Data Warehouse,RDS,57.59
+2026-06-09,aws,Observability,CloudWatch,23.01
+2026-06-09,aws,ML Pipeline,S3,34.62
+2026-06-09,gcp,Web Platform,Compute Engine,46.59
+2026-06-09,gcp,Analytics,BigQuery,54.78
+2026-06-09,gcp,Compute Cluster,GKE,53.02
+2026-06-09,gcp,Storage,Cloud Storage,20.78
+2026-06-10,aws,Core Platform,EC2,48.19
+2026-06-10,aws,Data Warehouse,RDS,55.77
+2026-06-10,aws,Observability,CloudWatch,21.87
+2026-06-10,aws,ML Pipeline,S3,33.17
+2026-06-10,gcp,Web Platform,Compute Engine,44.28
+2026-06-10,gcp,Analytics,BigQuery,61.46
+2026-06-10,gcp,Compute Cluster,GKE,47.57
+2026-06-10,gcp,Storage,Cloud Storage,18.28
+2026-06-11,aws,Core Platform,EC2,51.08
+2026-06-11,aws,Data Warehouse,RDS,61.53
+2026-06-11,aws,Observability,CloudWatch,22.39
+2026-06-11,aws,ML Pipeline,S3,32.46
+2026-06-11,gcp,Web Platform,Compute Engine,47.62
+2026-06-11,gcp,Analytics,BigQuery,51.07
+2026-06-11,gcp,Compute Cluster,GKE,43.82
+2026-06-11,gcp,Storage,Cloud Storage,18.22
+2026-06-12,aws,Core Platform,EC2,49.11
+2026-06-12,aws,Data Warehouse,RDS,48.82
+2026-06-12,aws,Observability,CloudWatch,20.98
+2026-06-12,aws,ML Pipeline,S3,30.49
+2026-06-12,gcp,Web Platform,Compute Engine,40.57
+2026-06-12,gcp,Analytics,BigQuery,51.46
+2026-06-12,gcp,Compute Cluster,GKE,48.38
+2026-06-12,gcp,Storage,Cloud Storage,21.16
+2026-06-13,aws,Core Platform,EC2,46.54
+2026-06-13,aws,Data Warehouse,RDS,50.94
+2026-06-13,aws,Observability,CloudWatch,20.21
+2026-06-13,aws,ML Pipeline,S3,28.82
+2026-06-13,gcp,Web Platform,Compute Engine,42.55
+2026-06-13,gcp,Analytics,BigQuery,46.61
+2026-06-13,gcp,Compute Cluster,GKE,46.50
+2026-06-13,gcp,Storage,Cloud Storage,19.58
+2026-06-14,aws,Core Platform,EC2,43.05
+2026-06-14,aws,Data Warehouse,RDS,53.54
+2026-06-14,aws,Observability,CloudWatch,19.26
+2026-06-14,aws,ML Pipeline,S3,29.69
+2026-06-14,gcp,Web Platform,Compute Engine,38.98
+2026-06-14,gcp,Analytics,BigQuery,51.14
+2026-06-14,gcp,Compute Cluster,GKE,52.50
+2026-06-14,gcp,Storage,Cloud Storage,19.55
+2026-06-15,aws,Core Platform,EC2,47.99
+2026-06-15,aws,Data Warehouse,RDS,58.12
+2026-06-15,aws,Observability,CloudWatch,24.68
+2026-06-15,aws,ML Pipeline,S3,35.33
+2026-06-15,gcp,Web Platform,Compute Engine,43.03
+2026-06-15,gcp,Analytics,BigQuery,49.01
+2026-06-15,gcp,Compute Cluster,GKE,54.36
+2026-06-15,gcp,Storage,Cloud Storage,20.97
+2026-06-16,aws,Core Platform,EC2,53.19
+2026-06-16,aws,Data Warehouse,RDS,59.66
+2026-06-16,aws,Observability,CloudWatch,26.72
+2026-06-16,aws,ML Pipeline,S3,32.99
+2026-06-16,gcp,Web Platform,Compute Engine,48.70
+2026-06-16,gcp,Analytics,BigQuery,54.94
+2026-06-16,gcp,Compute Cluster,GKE,51.04
+2026-06-16,gcp,Storage,Cloud Storage,19.18
+2026-06-17,aws,Core Platform,EC2,49.36
+2026-06-17,aws,Data Warehouse,RDS,65.44
+2026-06-17,aws,Observability,CloudWatch,24.67
+2026-06-17,aws,ML Pipeline,S3,34.31
+2026-06-17,gcp,Web Platform,Compute Engine,37.76
+2026-06-17,gcp,Analytics,BigQuery,57.17
+2026-06-17,gcp,Compute Cluster,GKE,54.07
+2026-06-17,gcp,Storage,Cloud Storage,19.41
+2026-06-18,aws,Core Platform,EC2,46.60
+2026-06-18,aws,Data Warehouse,RDS,57.97
+2026-06-18,aws,Observability,CloudWatch,25.01
+2026-06-18,aws,ML Pipeline,S3,29.14
+2026-06-18,gcp,Web Platform,Compute Engine,42.31
+2026-06-18,gcp,Analytics,BigQuery,57.57
+2026-06-18,gcp,Compute Cluster,GKE,48.64
+2026-06-18,gcp,Storage,Cloud Storage,18.72
+2026-06-19,aws,Core Platform,EC2,46.78
+2026-06-19,aws,Data Warehouse,RDS,51.18
+2026-06-19,aws,Observability,CloudWatch,21.98
+2026-06-19,aws,ML Pipeline,S3,27.91
+2026-06-19,gcp,Web Platform,Compute Engine,44.04
+2026-06-19,gcp,Analytics,BigQuery,50.80
+2026-06-19,gcp,Compute Cluster,GKE,55.42
+2026-06-19,gcp,Storage,Cloud Storage,18.91
+2026-06-20,aws,Core Platform,EC2,49.29
+2026-06-20,aws,Data Warehouse,RDS,50.32
+2026-06-20,aws,Observability,CloudWatch,21.47
+2026-06-20,aws,ML Pipeline,S3,31.21
+2026-06-20,gcp,Web Platform,Compute Engine,45.15
+2026-06-20,gcp,Analytics,BigQuery,44.67
+2026-06-20,gcp,Compute Cluster,GKE,51.30
+2026-06-20,gcp,Storage,Cloud Storage,19.45
+2026-06-21,aws,Core Platform,EC2,50.60
+2026-06-21,aws,Data Warehouse,RDS,59.29
+2026-06-21,aws,Observability,CloudWatch,22.55
+2026-06-21,aws,ML Pipeline,S3,30.76
+2026-06-21,gcp,Web Platform,Compute Engine,37.87
+2026-06-21,gcp,Analytics,BigQuery,52.35
+2026-06-21,gcp,Compute Cluster,GKE,49.42
+2026-06-21,gcp,Storage,Cloud Storage,22.08
+2026-06-22,aws,Core Platform,EC2,46.42
+2026-06-22,aws,Data Warehouse,RDS,60.95
+2026-06-22,aws,Observability,CloudWatch,21.15
+2026-06-22,aws,ML Pipeline,S3,32.24
+2026-06-22,gcp,Web Platform,Compute Engine,44.04
+2026-06-22,gcp,Analytics,BigQuery,57.39
+2026-06-22,gcp,Compute Cluster,GKE,57.40
+2026-06-22,gcp,Storage,Cloud Storage,20.22
+2026-06-23,aws,Core Platform,EC2,47.03
+2026-06-23,aws,Data Warehouse,RDS,63.85
+2026-06-23,aws,Observability,CloudWatch,24.89
+2026-06-23,aws,ML Pipeline,S3,34.35
+2026-06-23,gcp,Web Platform,Compute Engine,43.36
+2026-06-23,gcp,Analytics,BigQuery,60.74
+2026-06-23,gcp,Compute Cluster,GKE,53.95
+2026-06-23,gcp,Storage,Cloud Storage,21.33
+2026-06-24,aws,Core Platform,EC2,55.79
+2026-06-24,aws,Data Warehouse,RDS,64.45
+2026-06-24,aws,Observability,CloudWatch,24.09
+2026-06-24,aws,ML Pipeline,S3,36.71
+2026-06-24,gcp,Web Platform,Compute Engine,46.89
+2026-06-24,gcp,Analytics,BigQuery,55.47
+2026-06-24,gcp,Compute Cluster,GKE,53.05
+2026-06-24,gcp,Storage,Cloud Storage,21.64
+2026-06-25,aws,Core Platform,EC2,50.74
+2026-06-25,aws,Data Warehouse,RDS,61.81
+2026-06-25,aws,Observability,CloudWatch,24.31
+2026-06-25,aws,ML Pipeline,S3,29.55
+2026-06-25,gcp,Web Platform,Compute Engine,40.05
+2026-06-25,gcp,Analytics,BigQuery,55.61
+2026-06-25,gcp,Compute Cluster,GKE,50.98
+2026-06-25,gcp,Storage,Cloud Storage,18.00
+2026-06-26,aws,Core Platform,EC2,50.99
+2026-06-26,aws,Data Warehouse,RDS,59.42
+2026-06-26,aws,Observability,CloudWatch,20.19
+2026-06-26,aws,ML Pipeline,S3,30.51
+2026-06-26,gcp,Web Platform,Compute Engine,42.68
+2026-06-26,gcp,Analytics,BigQuery,47.12
+2026-06-26,gcp,Compute Cluster,GKE,49.50
+2026-06-26,gcp,Storage,Cloud Storage,18.04
+2026-06-27,aws,Core Platform,EC2,44.73
+2026-06-27,aws,Data Warehouse,RDS,58.06
+2026-06-27,aws,Observability,CloudWatch,22.11
+2026-06-27,aws,ML Pipeline,S3,28.63
+2026-06-27,gcp,Web Platform,Compute Engine,43.21
+2026-06-27,gcp,Analytics,BigQuery,54.60
+2026-06-27,gcp,Compute Cluster,GKE,45.52
+2026-06-27,gcp,Storage,Cloud Storage,18.68
+2026-06-28,aws,Core Platform,EC2,47.73
+2026-06-28,aws,Data Warehouse,RDS,66.00
+2026-06-28,aws,Observability,CloudWatch,19.45
+2026-06-28,aws,ML Pipeline,S3,32.38
+2026-06-28,gcp,Web Platform,Compute Engine,41.90
+2026-06-28,gcp,Analytics,BigQuery,52.14
+2026-06-28,gcp,Compute Cluster,GKE,55.39
+2026-06-28,gcp,Storage,Cloud Storage,18.98
+2026-06-29,aws,Core Platform,EC2,57.31
+2026-06-29,aws,Data Warehouse,RDS,58.50
+2026-06-29,aws,Observability,CloudWatch,23.62
+2026-06-29,aws,ML Pipeline,S3,31.21
+2026-06-29,gcp,Web Platform,Compute Engine,42.80
+2026-06-29,gcp,Analytics,BigQuery,55.17
+2026-06-29,gcp,Compute Cluster,GKE,50.49
+2026-06-29,gcp,Storage,Cloud Storage,20.02
+2026-06-30,aws,Core Platform,EC2,45.14
+2026-06-30,aws,Data Warehouse,RDS,70.24
+2026-06-30,aws,Observability,CloudWatch,23.27
+2026-06-30,aws,ML Pipeline,S3,36.20
+2026-06-30,gcp,Web Platform,Compute Engine,43.78
+2026-06-30,gcp,Analytics,BigQuery,57.78
+2026-06-30,gcp,Compute Cluster,GKE,63.18
+2026-06-30,gcp,Storage,Cloud Storage,18.80
+2026-07-01,aws,Core Platform,EC2,47.72
+2026-07-01,aws,Data Warehouse,RDS,59.29
+2026-07-01,aws,Observability,CloudWatch,23.64
+2026-07-01,aws,ML Pipeline,S3,32.99
+2026-07-01,gcp,Web Platform,Compute Engine,51.33
+2026-07-01,gcp,Analytics,BigQuery,55.14
+2026-07-01,gcp,Compute Cluster,GKE,45.77
+2026-07-01,gcp,Storage,Cloud Storage,18.80
+2026-07-02,aws,Core Platform,EC2,55.47
+2026-07-02,aws,Data Warehouse,RDS,60.70
+2026-07-02,aws,Observability,CloudWatch,19.08
+2026-07-02,aws,ML Pipeline,S3,30.08
+2026-07-02,gcp,Web Platform,Compute Engine,50.16
+2026-07-02,gcp,Analytics,BigQuery,61.17
+2026-07-02,gcp,Compute Cluster,GKE,50.47
+2026-07-02,gcp,Storage,Cloud Storage,18.85
+2026-07-03,aws,Core Platform,EC2,44.92
+2026-07-03,aws,Data Warehouse,RDS,52.94
+2026-07-03,aws,Observability,CloudWatch,21.01
+2026-07-03,aws,ML Pipeline,S3,30.26
+2026-07-03,gcp,Web Platform,Compute Engine,45.42
+2026-07-03,gcp,Analytics,BigQuery,49.51
+2026-07-03,gcp,Compute Cluster,GKE,43.16
+2026-07-03,gcp,Storage,Cloud Storage,17.05
+2026-07-04,aws,Core Platform,EC2,43.70
+2026-07-04,aws,Data Warehouse,RDS,57.05
+2026-07-04,aws,Observability,CloudWatch,17.71
+2026-07-04,aws,ML Pipeline,S3,29.10
+2026-07-04,gcp,Web Platform,Compute Engine,43.56
+2026-07-04,gcp,Analytics,BigQuery,54.90
+2026-07-04,gcp,Compute Cluster,GKE,46.63
+2026-07-04,gcp,Storage,Cloud Storage,19.42
+2026-07-05,aws,Core Platform,EC2,46.39
+2026-07-05,aws,Data Warehouse,RDS,53.21
+2026-07-05,aws,Observability,CloudWatch,20.65
+2026-07-05,aws,ML Pipeline,S3,34.31
+2026-07-05,gcp,Web Platform,Compute Engine,45.42
+2026-07-05,gcp,Analytics,BigQuery,52.63
+2026-07-05,gcp,Compute Cluster,GKE,58.52
+2026-07-05,gcp,Storage,Cloud Storage,19.09
+2026-07-06,aws,Core Platform,EC2,51.58
+2026-07-06,aws,Data Warehouse,RDS,59.59
+2026-07-06,aws,Observability,CloudWatch,22.32
+2026-07-06,aws,ML Pipeline,S3,37.64
+2026-07-06,gcp,Web Platform,Compute Engine,48.76
+2026-07-06,gcp,Analytics,BigQuery,48.45
+2026-07-06,gcp,Compute Cluster,GKE,49.13
+2026-07-06,gcp,Storage,Cloud Storage,20.61
+2026-07-07,aws,Core Platform,EC2,54.12
+2026-07-07,aws,Data Warehouse,RDS,54.97
+2026-07-07,aws,Observability,CloudWatch,19.81
+2026-07-07,aws,ML Pipeline,S3,29.11
+2026-07-07,gcp,Web Platform,Compute Engine,45.92
+2026-07-07,gcp,Analytics,BigQuery,54.60
+2026-07-07,gcp,Compute Cluster,GKE,52.85
+2026-07-07,gcp,Storage,Cloud Storage,19.35
+2026-07-08,aws,Core Platform,EC2,47.68
+2026-07-08,aws,Data Warehouse,RDS,52.03
+2026-07-08,aws,Observability,CloudWatch,23.37
+2026-07-08,aws,ML Pipeline,S3,33.25
+2026-07-08,gcp,Web Platform,Compute Engine,49.40
+2026-07-08,gcp,Analytics,BigQuery,57.46
+2026-07-08,gcp,Compute Cluster,GKE,50.34
+2026-07-08,gcp,Storage,Cloud Storage,21.65
+2026-07-09,aws,Core Platform,EC2,49.68
+2026-07-09,aws,Data Warehouse,RDS,55.10
+2026-07-09,aws,Observability,CloudWatch,21.21
+2026-07-09,aws,ML Pipeline,S3,29.95
+2026-07-09,gcp,Web Platform,Compute Engine,38.58
+2026-07-09,gcp,Analytics,BigQuery,53.06
+2026-07-09,gcp,Compute Cluster,GKE,49.70
+2026-07-09,gcp,Storage,Cloud Storage,18.63
+2026-07-10,aws,Core Platform,EC2,45.38
+2026-07-10,aws,Data Warehouse,RDS,56.28
+2026-07-10,aws,Observability,CloudWatch,23.54
+2026-07-10,aws,ML Pipeline,S3,30.44
+2026-07-10,gcp,Web Platform,Compute Engine,41.23
+2026-07-10,gcp,Analytics,BigQuery,48.20
+2026-07-10,gcp,Compute Cluster,GKE,46.95
+2026-07-10,gcp,Storage,Cloud Storage,17.08
+2026-07-11,aws,Core Platform,EC2,45.60
+2026-07-11,aws,Data Warehouse,RDS,54.20
+2026-07-11,aws,Observability,CloudWatch,23.75
+2026-07-11,aws,ML Pipeline,S3,32.76
+2026-07-11,gcp,Web Platform,Compute Engine,43.95
+2026-07-11,gcp,Analytics,BigQuery,46.97
+2026-07-11,gcp,Compute Cluster,GKE,49.28
+2026-07-11,gcp,Storage,Cloud Storage,17.52
+2026-07-12,aws,Core Platform,EC2,47.29
+2026-07-12,aws,Data Warehouse,RDS,56.96
+2026-07-12,aws,Observability,CloudWatch,21.01
+2026-07-12,aws,ML Pipeline,S3,36.63
+2026-07-12,gcp,Web Platform,Compute Engine,43.05
+2026-07-12,gcp,Analytics,BigQuery,44.33
+2026-07-12,gcp,Compute Cluster,GKE,51.01
+2026-07-12,gcp,Storage,Cloud Storage,19.34
+2026-07-13,aws,Core Platform,EC2,48.33
+2026-07-13,aws,Data Warehouse,RDS,60.07
+2026-07-13,aws,Observability,CloudWatch,23.89
+2026-07-13,aws,ML Pipeline,S3,29.45
+2026-07-13,gcp,Web Platform,Compute Engine,40.03
+2026-07-13,gcp,Analytics,BigQuery,55.86
+2026-07-13,gcp,Compute Cluster,GKE,56.29
+2026-07-13,gcp,Storage,Cloud Storage,23.38
+2026-07-14,aws,Core Platform,EC2,56.24
+2026-07-14,aws,Data Warehouse,RDS,52.44
+2026-07-14,aws,Observability,CloudWatch,25.18
+2026-07-14,aws,ML Pipeline,S3,30.12
+2026-07-14,gcp,Web Platform,Compute Engine,49.82
+2026-07-14,gcp,Analytics,BigQuery,56.13
+2026-07-14,gcp,Compute Cluster,GKE,49.44
+2026-07-14,gcp,Storage,Cloud Storage,23.84
+2026-07-15,aws,Core Platform,EC2,52.96
+2026-07-15,aws,Data Warehouse,RDS,53.14
+2026-07-15,aws,Observability,CloudWatch,24.17
+2026-07-15,aws,ML Pipeline,S3,31.91
+2026-07-15,gcp,Web Platform,Compute Engine,45.87
+2026-07-15,gcp,Analytics,BigQuery,53.61
+2026-07-15,gcp,Compute Cluster,GKE,57.53
+2026-07-15,gcp,Storage,Cloud Storage,18.64
+2026-07-16,aws,Core Platform,EC2,50.45
+2026-07-16,aws,Data Warehouse,RDS,65.52
+2026-07-16,aws,Observability,CloudWatch,21.56
+2026-07-16,aws,ML Pipeline,S3,32.43
+2026-07-16,gcp,Web Platform,Compute Engine,44.86
+2026-07-16,gcp,Analytics,BigQuery,51.07
+2026-07-16,gcp,Compute Cluster,GKE,52.90
+2026-07-16,gcp,Storage,Cloud Storage,19.73
+2026-07-17,aws,Core Platform,EC2,44.32
+2026-07-17,aws,Data Warehouse,RDS,62.71
+2026-07-17,aws,Observability,CloudWatch,23.12
+2026-07-17,aws,ML Pipeline,S3,30.69
+2026-07-17,gcp,Web Platform,Compute Engine,40.54
+2026-07-17,gcp,Analytics,BigQuery,48.71
+2026-07-17,gcp,Compute Cluster,GKE,52.89
+2026-07-17,gcp,Storage,Cloud Storage,18.84
+2026-07-18,aws,Core Platform,EC2,47.27
+2026-07-18,aws,Data Warehouse,RDS,54.90
+2026-07-18,aws,Observability,CloudWatch,22.88
+2026-07-18,aws,ML Pipeline,S3,31.13
+2026-07-18,gcp,Web Platform,Compute Engine,43.16
+2026-07-18,gcp,Analytics,BigQuery,50.09
+2026-07-18,gcp,Compute Cluster,GKE,51.64
+2026-07-18,gcp,Storage,Cloud Storage,20.06
+2026-07-19,aws,Core Platform,EC2,46.23
+2026-07-19,aws,Data Warehouse,RDS,54.10
+2026-07-19,aws,Observability,CloudWatch,21.49
+2026-07-19,aws,ML Pipeline,S3,31.15
+2026-07-19,gcp,Web Platform,Compute Engine,39.06
+2026-07-19,gcp,Analytics,BigQuery,55.21
+2026-07-19,gcp,Compute Cluster,GKE,50.81
+2026-07-19,gcp,Storage,Cloud Storage,22.10
+2026-07-20,aws,Core Platform,EC2,56.14
+2026-07-20,aws,Data Warehouse,RDS,60.52
+2026-07-20,aws,Observability,CloudWatch,21.62
+2026-07-20,aws,ML Pipeline,S3,33.21
+2026-07-20,gcp,Web Platform,Compute Engine,43.59
+2026-07-20,gcp,Analytics,BigQuery,49.79
+2026-07-20,gcp,Compute Cluster,GKE,52.67
+2026-07-20,gcp,Storage,Cloud Storage,21.26
+2026-07-21,aws,Core Platform,EC2,49.73
+2026-07-21,aws,Data Warehouse,RDS,59.70
+2026-07-21,aws,Observability,CloudWatch,23.41
+2026-07-21,aws,ML Pipeline,S3,38.27
+2026-07-21,gcp,Web Platform,Compute Engine,45.44
+2026-07-21,gcp,Analytics,BigQuery,54.23
+2026-07-21,gcp,Compute Cluster,GKE,53.52
+2026-07-21,gcp,Storage,Cloud Storage,22.32
+2026-07-22,aws,Core Platform,EC2,49.75
+2026-07-22,aws,Data Warehouse,RDS,64.88
+2026-07-22,aws,Observability,CloudWatch,25.37
+2026-07-22,aws,ML Pipeline,S3,34.81
+2026-07-22,gcp,Web Platform,Compute Engine,50.89
+2026-07-22,gcp,Analytics,BigQuery,55.34
+2026-07-22,gcp,Compute Cluster,GKE,57.93
+2026-07-22,gcp,Storage,Cloud Storage,19.30
+2026-07-23,aws,Core Platform,EC2,49.58
+2026-07-23,aws,Data Warehouse,RDS,65.51
+2026-07-23,aws,Observability,CloudWatch,24.38
+2026-07-23,aws,ML Pipeline,S3,31.52
+2026-07-23,gcp,Web Platform,Compute Engine,42.06
+2026-07-23,gcp,Analytics,BigQuery,57.48
+2026-07-23,gcp,Compute Cluster,GKE,49.44
+2026-07-23,gcp,Storage,Cloud Storage,18.16
+2026-07-24,aws,Core Platform,EC2,46.74
+2026-07-24,aws,Data Warehouse,RDS,59.16
+2026-07-24,aws,Observability,CloudWatch,19.13
+2026-07-24,aws,ML Pipeline,S3,31.14
+2026-07-24,gcp,Web Platform,Compute Engine,44.21
+2026-07-24,gcp,Analytics,BigQuery,51.10
+2026-07-24,gcp,Compute Cluster,GKE,52.76
+2026-07-24,gcp,Storage,Cloud Storage,19.39
+2026-07-25,aws,Core Platform,EC2,45.70
+2026-07-25,aws,Data Warehouse,RDS,54.80
+2026-07-25,aws,Observability,CloudWatch,23.05
+2026-07-25,aws,ML Pipeline,S3,27.62
+2026-07-25,gcp,Web Platform,Compute Engine,41.70
+2026-07-25,gcp,Analytics,BigQuery,50.13
+2026-07-25,gcp,Compute Cluster,GKE,49.35
+2026-07-25,gcp,Storage,Cloud Storage,19.04
+2026-07-26,aws,Core Platform,EC2,48.47
+2026-07-26,aws,Data Warehouse,RDS,63.16
+2026-07-26,aws,Observability,CloudWatch,23.14
+2026-07-26,aws,ML Pipeline,S3,31.24
+2026-07-26,gcp,Web Platform,Compute Engine,39.91
+2026-07-26,gcp,Analytics,BigQuery,56.18
+2026-07-26,gcp,Compute Cluster,GKE,52.52
+2026-07-26,gcp,Storage,Cloud Storage,21.39
+2026-07-27,aws,Core Platform,EC2,48.30
+2026-07-27,aws,Data Warehouse,RDS,61.81
+2026-07-27,aws,Observability,CloudWatch,23.71
+2026-07-27,aws,ML Pipeline,S3,32.94
+2026-07-27,gcp,Web Platform,Compute Engine,45.51
+2026-07-27,gcp,Analytics,BigQuery,50.02
+2026-07-27,gcp,Compute Cluster,GKE,55.86
+2026-07-27,gcp,Storage,Cloud Storage,21.17
+2026-07-28,aws,Core Platform,EC2,57.07
+2026-07-28,aws,Data Warehouse,RDS,73.11
+2026-07-28,aws,Observability,CloudWatch,23.75
+2026-07-28,aws,ML Pipeline,S3,33.28
+2026-07-28,gcp,Web Platform,Compute Engine,47.65
+2026-07-28,gcp,Analytics,BigQuery,65.54
+2026-07-28,gcp,Compute Cluster,GKE,47.94
+2026-07-28,gcp,Storage,Cloud Storage,21.09
+2026-07-29,aws,Core Platform,EC2,48.72
+2026-07-29,aws,Data Warehouse,RDS,52.82
+2026-07-29,aws,Observability,CloudWatch,20.63
+2026-07-29,aws,ML Pipeline,S3,29.44
+2026-07-29,gcp,Web Platform,Compute Engine,51.61
+2026-07-29,gcp,Analytics,BigQuery,54.63
+2026-07-29,gcp,Compute Cluster,GKE,52.11
+2026-07-29,gcp,Storage,Cloud Storage,18.32
+2026-07-30,aws,Core Platform,EC2,54.55
+2026-07-30,aws,Data Warehouse,RDS,56.56
+2026-07-30,aws,Observability,CloudWatch,24.54
+2026-07-30,aws,ML Pipeline,S3,28.80
+2026-07-30,gcp,Web Platform,Compute Engine,44.66
+2026-07-30,gcp,Analytics,BigQuery,56.02
+2026-07-30,gcp,Compute Cluster,GKE,50.43
+2026-07-30,gcp,Storage,Cloud Storage,20.62
+2026-07-31,aws,Core Platform,EC2,50.47
+2026-07-31,aws,Data Warehouse,RDS,53.43
+2026-07-31,aws,Observability,CloudWatch,20.83
+2026-07-31,aws,ML Pipeline,S3,28.72
+2026-07-31,gcp,Web Platform,Compute Engine,46.98
+2026-07-31,gcp,Analytics,BigQuery,54.22
+2026-07-31,gcp,Compute Cluster,GKE,47.78
+2026-07-31,gcp,Storage,Cloud Storage,19.32
+2026-08-01,aws,Core Platform,EC2,46.89
+2026-08-01,aws,Data Warehouse,RDS,56.22
+2026-08-01,aws,Observability,CloudWatch,21.71
+2026-08-01,aws,ML Pipeline,S3,33.19
+2026-08-01,gcp,Web Platform,Compute Engine,43.23
+2026-08-01,gcp,Analytics,BigQuery,50.57
+2026-08-01,gcp,Compute Cluster,GKE,44.55
+2026-08-01,gcp,Storage,Cloud Storage,19.33
+2026-08-02,aws,Core Platform,EC2,47.20
+2026-08-02,aws,Data Warehouse,RDS,59.21
+2026-08-02,aws,Observability,CloudWatch,19.44
+2026-08-02,aws,ML Pipeline,S3,33.74
+2026-08-02,gcp,Web Platform,Compute Engine,40.15
+2026-08-02,gcp,Analytics,BigQuery,50.17
+2026-08-02,gcp,Compute Cluster,GKE,52.81
+2026-08-02,gcp,Storage,Cloud Storage,17.68
+2026-08-03,aws,Core Platform,EC2,50.92
+2026-08-03,aws,Data Warehouse,RDS,60.77
+2026-08-03,aws,Observability,CloudWatch,21.69
+2026-08-03,aws,ML Pipeline,S3,35.92
+2026-08-03,gcp,Web Platform,Compute Engine,50.32
+2026-08-03,gcp,Analytics,BigQuery,48.10
+2026-08-03,gcp,Compute Cluster,GKE,46.79
+2026-08-03,gcp,Storage,Cloud Storage,21.31
+2026-08-04,aws,Core Platform,EC2,48.75
+2026-08-04,aws,Data Warehouse,RDS,60.71
+2026-08-04,aws,Observability,CloudWatch,23.89
+2026-08-04,aws,ML Pipeline,S3,34.99
+2026-08-04,gcp,Web Platform,Compute Engine,47.02
+2026-08-04,gcp,Analytics,BigQuery,57.18
+2026-08-04,gcp,Compute Cluster,GKE,50.11
+2026-08-04,gcp,Storage,Cloud Storage,22.25
+2026-08-05,aws,Core Platform,EC2,51.90
+2026-08-05,aws,Data Warehouse,RDS,63.19
+2026-08-05,aws,Observability,CloudWatch,22.52
+2026-08-05,aws,ML Pipeline,S3,32.90
+2026-08-05,gcp,Web Platform,Compute Engine,47.51
+2026-08-05,gcp,Analytics,BigQuery,55.80
+2026-08-05,gcp,Compute Cluster,GKE,48.46
+2026-08-05,gcp,Storage,Cloud Storage,21.06
+2026-08-06,aws,Core Platform,EC2,56.69
+2026-08-06,aws,Data Warehouse,RDS,60.21
+2026-08-06,aws,Observability,CloudWatch,23.34
+2026-08-06,aws,ML Pipeline,S3,33.01
+2026-08-06,gcp,Web Platform,Compute Engine,49.31
+2026-08-06,gcp,Analytics,BigQuery,55.14
+2026-08-06,gcp,Compute Cluster,GKE,50.31
+2026-08-06,gcp,Storage,Cloud Storage,20.27
+2026-08-07,aws,Core Platform,EC2,49.51
+2026-08-07,aws,Data Warehouse,RDS,52.85
+2026-08-07,aws,Observability,CloudWatch,21.46
+2026-08-07,aws,ML Pipeline,S3,26.78
+2026-08-07,gcp,Web Platform,Compute Engine,44.14
+2026-08-07,gcp,Analytics,BigQuery,52.86
+2026-08-07,gcp,Compute Cluster,GKE,51.56
+2026-08-07,gcp,Storage,Cloud Storage,18.89
+2026-08-08,aws,Core Platform,EC2,50.45
+2026-08-08,aws,Data Warehouse,RDS,55.27
+2026-08-08,aws,Observability,CloudWatch,19.98
+2026-08-08,aws,ML Pipeline,S3,28.20
+2026-08-08,gcp,Web Platform,Compute Engine,39.94
+2026-08-08,gcp,Analytics,BigQuery,45.95
+2026-08-08,gcp,Compute Cluster,GKE,49.64
+2026-08-08,gcp,Storage,Cloud Storage,18.77
+2026-08-09,aws,Core Platform,EC2,49.68
+2026-08-09,aws,Data Warehouse,RDS,56.86
+2026-08-09,aws,Observability,CloudWatch,23.79
+2026-08-09,aws,ML Pipeline,S3,34.88
+2026-08-09,gcp,Web Platform,Compute Engine,41.12
+2026-08-09,gcp,Analytics,BigQuery,50.71
+2026-08-09,gcp,Compute Cluster,GKE,47.90
+2026-08-09,gcp,Storage,Cloud Storage,17.89
+2026-08-10,aws,Core Platform,EC2,52.05
+2026-08-10,aws,Data Warehouse,RDS,63.91
+2026-08-10,aws,Observability,CloudWatch,23.44
+2026-08-10,aws,ML Pipeline,S3,33.13
+2026-08-10,gcp,Web Platform,Compute Engine,47.83
+2026-08-10,gcp,Analytics,BigQuery,45.87
+2026-08-10,gcp,Compute Cluster,GKE,52.82
+2026-08-10,gcp,Storage,Cloud Storage,21.17
+2026-08-11,aws,Core Platform,EC2,49.89
+2026-08-11,aws,Data Warehouse,RDS,66.96
+2026-08-11,aws,Observability,CloudWatch,25.63
+2026-08-11,aws,ML Pipeline,S3,34.16
+2026-08-11,gcp,Web Platform,Compute Engine,46.15
+2026-08-11,gcp,Analytics,BigQuery,54.61
+2026-08-11,gcp,Compute Cluster,GKE,51.91
+2026-08-11,gcp,Storage,Cloud Storage,19.49
+2026-08-12,aws,Core Platform,EC2,56.86
+2026-08-12,aws,Data Warehouse,RDS,65.40
+2026-08-12,aws,Observability,CloudWatch,25.07
+2026-08-12,aws,ML Pipeline,S3,31.52
+2026-08-12,gcp,Web Platform,Compute Engine,53.07
+2026-08-12,gcp,Analytics,BigQuery,63.12
+2026-08-12,gcp,Compute Cluster,GKE,53.74
+2026-08-12,gcp,Storage,Cloud Storage,19.57
+2026-08-13,aws,Core Platform,EC2,47.75
+2026-08-13,aws,Data Warehouse,RDS,60.76
+2026-08-13,aws,Observability,CloudWatch,21.56
+2026-08-13,aws,ML Pipeline,S3,32.41
+2026-08-13,gcp,Web Platform,Compute Engine,48.53
+2026-08-13,gcp,Analytics,BigQuery,48.68
+2026-08-13,gcp,Compute Cluster,GKE,57.70
+2026-08-13,gcp,Storage,Cloud Storage,21.93
+2026-08-14,aws,Core Platform,EC2,44.30
+2026-08-14,aws,Data Warehouse,RDS,51.47
+2026-08-14,aws,Observability,CloudWatch,21.73
+2026-08-14,aws,ML Pipeline,S3,29.48
+2026-08-14,gcp,Web Platform,Compute Engine,42.41
+2026-08-14,gcp,Analytics,BigQuery,43.03
+2026-08-14,gcp,Compute Cluster,GKE,48.57
+2026-08-14,gcp,Storage,Cloud Storage,21.63
+2026-08-15,aws,Core Platform,EC2,43.30
+2026-08-15,aws,Data Warehouse,RDS,54.91
+2026-08-15,aws,Observability,CloudWatch,20.03
+2026-08-15,aws,ML Pipeline,S3,33.36
+2026-08-15,gcp,Web Platform,Compute Engine,41.21
+2026-08-15,gcp,Analytics,BigQuery,57.43
+2026-08-15,gcp,Compute Cluster,GKE,50.06
+2026-08-15,gcp,Storage,Cloud Storage,19.16
+2026-08-16,aws,Core Platform,EC2,48.94
+2026-08-16,aws,Data Warehouse,RDS,55.71
+2026-08-16,aws,Observability,CloudWatch,21.11
+2026-08-16,aws,ML Pipeline,S3,34.18
+2026-08-16,gcp,Web Platform,Compute Engine,41.84
+2026-08-16,gcp,Analytics,BigQuery,53.12
+2026-08-16,gcp,Compute Cluster,GKE,52.75
+2026-08-16,gcp,Storage,Cloud Storage,19.86
+2026-08-17,aws,Core Platform,EC2,50.81
+2026-08-17,aws,Data Warehouse,RDS,67.60
+2026-08-17,aws,Observability,CloudWatch,22.59
+2026-08-17,aws,ML Pipeline,S3,38.92
+2026-08-17,gcp,Web Platform,Compute Engine,43.60
+2026-08-17,gcp,Analytics,BigQuery,52.65
+2026-08-17,gcp,Compute Cluster,GKE,62.77
+2026-08-17,gcp,Storage,Cloud Storage,21.65
+2026-08-18,aws,Core Platform,EC2,56.33
+2026-08-18,aws,Data Warehouse,RDS,66.55
+2026-08-18,aws,Observability,CloudWatch,22.27
+2026-08-18,aws,ML Pipeline,S3,35.58
+2026-08-18,gcp,Web Platform,Compute Engine,44.75
+2026-08-18,gcp,Analytics,BigQuery,52.62
+2026-08-18,gcp,Compute Cluster,GKE,49.28
+2026-08-18,gcp,Storage,Cloud Storage,21.78
+2026-08-19,aws,Core Platform,EC2,54.45
+2026-08-19,aws,Data Warehouse,RDS,64.94
+2026-08-19,aws,Observability,CloudWatch,24.18
+2026-08-19,aws,ML Pipeline,S3,32.47
+2026-08-19,gcp,Web Platform,Compute Engine,43.97
+2026-08-19,gcp,Analytics,BigQuery,55.69
+2026-08-19,gcp,Compute Cluster,GKE,51.26
+2026-08-19,gcp,Storage,Cloud Storage,20.72
+2026-08-20,aws,Core Platform,EC2,51.11
+2026-08-20,aws,Data Warehouse,RDS,57.72
+2026-08-20,aws,Observability,CloudWatch,23.28
+2026-08-20,aws,ML Pipeline,S3,30.97
+2026-08-20,gcp,Web Platform,Compute Engine,45.84
+2026-08-20,gcp,Analytics,BigQuery,57.76
+2026-08-20,gcp,Compute Cluster,GKE,53.26
+2026-08-20,gcp,Storage,Cloud Storage,20.58
+2026-08-21,aws,Core Platform,EC2,43.78
+2026-08-21,aws,Data Warehouse,RDS,57.38
+2026-08-21,aws,Observability,CloudWatch,23.14
+2026-08-21,aws,ML Pipeline,S3,32.80
+2026-08-21,gcp,Web Platform,Compute Engine,39.38
+2026-08-21,gcp,Analytics,BigQuery,54.22
+2026-08-21,gcp,Compute Cluster,GKE,54.60
+2026-08-21,gcp,Storage,Cloud Storage,19.08
+2026-08-22,aws,Core Platform,EC2,47.52
+2026-08-22,aws,Data Warehouse,RDS,59.73
+2026-08-22,aws,Observability,CloudWatch,23.02
+2026-08-22,aws,ML Pipeline,S3,33.12
+2026-08-22,gcp,Web Platform,Compute Engine,43.04
+2026-08-22,gcp,Analytics,BigQuery,53.47
+2026-08-22,gcp,Compute Cluster,GKE,47.89
+2026-08-22,gcp,Storage,Cloud Storage,19.23
+2026-08-23,aws,Core Platform,EC2,52.59
+2026-08-23,aws,Data Warehouse,RDS,58.95
+2026-08-23,aws,Observability,CloudWatch,23.22
+2026-08-23,aws,ML Pipeline,S3,31.97
+2026-08-23,gcp,Web Platform,Compute Engine,45.79
+2026-08-23,gcp,Analytics,BigQuery,51.47
+2026-08-23,gcp,Compute Cluster,GKE,55.38
+2026-08-23,gcp,Storage,Cloud Storage,19.01
+2026-08-24,aws,Core Platform,EC2,47.59
+2026-08-24,aws,Data Warehouse,RDS,63.69
+2026-08-24,aws,Observability,CloudWatch,24.77
+2026-08-24,aws,ML Pipeline,S3,34.95
+2026-08-24,gcp,Web Platform,Compute Engine,48.95
+2026-08-24,gcp,Analytics,BigQuery,55.80
+2026-08-24,gcp,Compute Cluster,GKE,56.29
+2026-08-24,gcp,Storage,Cloud Storage,19.77
+2026-08-25,aws,Core Platform,EC2,57.99
+2026-08-25,aws,Data Warehouse,RDS,67.84
+2026-08-25,aws,Observability,CloudWatch,25.94
+2026-08-25,aws,ML Pipeline,S3,34.91
+2026-08-25,gcp,Web Platform,Compute Engine,45.57
+2026-08-25,gcp,Analytics,BigQuery,58.18
+2026-08-25,gcp,Compute Cluster,GKE,57.66
+2026-08-25,gcp,Storage,Cloud Storage,21.11
+2026-08-26,aws,Core Platform,EC2,54.87
+2026-08-26,aws,Data Warehouse,RDS,59.27
+2026-08-26,aws,Observability,CloudWatch,24.87
+2026-08-26,aws,ML Pipeline,S3,31.87
+2026-08-26,gcp,Web Platform,Compute Engine,45.33
+2026-08-26,gcp,Analytics,BigQuery,58.72
+2026-08-26,gcp,Compute Cluster,GKE,48.13
+2026-08-26,gcp,Storage,Cloud Storage,21.38
+2026-08-27,aws,Core Platform,EC2,56.08
+2026-08-27,aws,Data Warehouse,RDS,62.37
+2026-08-27,aws,Observability,CloudWatch,21.90
+2026-08-27,aws,ML Pipeline,S3,29.75
+2026-08-27,gcp,Web Platform,Compute Engine,47.14
+2026-08-27,gcp,Analytics,BigQuery,48.10
+2026-08-27,gcp,Compute Cluster,GKE,52.75
+2026-08-27,gcp,Storage,Cloud Storage,20.27
+2026-08-28,aws,Core Platform,EC2,49.83
+2026-08-28,aws,Data Warehouse,RDS,57.79
+2026-08-28,aws,Observability,CloudWatch,22.65
+2026-08-28,aws,ML Pipeline,S3,31.33
+2026-08-28,gcp,Web Platform,Compute Engine,48.81
+2026-08-28,gcp,Analytics,BigQuery,54.54
+2026-08-28,gcp,Compute Cluster,GKE,47.62
+2026-08-28,gcp,Storage,Cloud Storage,18.21
+2026-08-29,aws,Core Platform,EC2,50.05
+2026-08-29,aws,Data Warehouse,RDS,64.46
+2026-08-29,aws,Observability,CloudWatch,21.75
+2026-08-29,aws,ML Pipeline,S3,28.79
+2026-08-29,gcp,Web Platform,Compute Engine,41.81
+2026-08-29,gcp,Analytics,BigQuery,46.13
+2026-08-29,gcp,Compute Cluster,GKE,50.52
+2026-08-29,gcp,Storage,Cloud Storage,17.27
+2026-08-30,aws,Core Platform,EC2,46.11
+2026-08-30,aws,Data Warehouse,RDS,52.18
+2026-08-30,aws,Observability,CloudWatch,21.26
+2026-08-30,aws,ML Pipeline,S3,33.44
+2026-08-30,gcp,Web Platform,Compute Engine,41.08
+2026-08-30,gcp,Analytics,BigQuery,48.40
+2026-08-30,gcp,Compute Cluster,GKE,51.66
+2026-08-30,gcp,Storage,Cloud Storage,19.33
+2026-08-31,aws,Core Platform,EC2,53.92
+2026-08-31,aws,Data Warehouse,RDS,65.60
+2026-08-31,aws,Observability,CloudWatch,23.92
+2026-08-31,aws,ML Pipeline,S3,30.78
+2026-08-31,gcp,Web Platform,Compute Engine,46.61
+2026-08-31,gcp,Analytics,BigQuery,58.95
+2026-08-31,gcp,Compute Cluster,GKE,51.28
+2026-08-31,gcp,Storage,Cloud Storage,18.68
+2026-09-01,aws,Core Platform,EC2,58.63
+2026-09-01,aws,Data Warehouse,RDS,62.75
+2026-09-01,aws,Observability,CloudWatch,23.74
+2026-09-01,aws,ML Pipeline,S3,34.01
+2026-09-01,gcp,Web Platform,Compute Engine,52.30
+2026-09-01,gcp,Analytics,BigQuery,59.84
+2026-09-01,gcp,Compute Cluster,GKE,53.15
+2026-09-01,gcp,Storage,Cloud Storage,21.74
+2026-09-02,aws,Core Platform,EC2,62.94
+2026-09-02,aws,Data Warehouse,RDS,69.78
+2026-09-02,aws,Observability,CloudWatch,24.96
+2026-09-02,aws,ML Pipeline,S3,30.65
+2026-09-02,gcp,Web Platform,Compute Engine,61.54
+2026-09-02,gcp,Analytics,BigQuery,53.84
+2026-09-02,gcp,Compute Cluster,GKE,51.97
+2026-09-02,gcp,Storage,Cloud Storage,19.34
+2026-09-03,aws,Core Platform,EC2,59.24
+2026-09-03,aws,Data Warehouse,RDS,63.00
+2026-09-03,aws,Observability,CloudWatch,20.69
+2026-09-03,aws,ML Pipeline,S3,32.15
+2026-09-03,gcp,Web Platform,Compute Engine,49.70
+2026-09-03,gcp,Analytics,BigQuery,54.79
+2026-09-03,gcp,Compute Cluster,GKE,46.76
+2026-09-03,gcp,Storage,Cloud Storage,18.45
+2026-09-04,aws,Core Platform,EC2,49.50
+2026-09-04,aws,Data Warehouse,RDS,58.39
+2026-09-04,aws,Observability,CloudWatch,21.13
+2026-09-04,aws,ML Pipeline,S3,32.22
+2026-09-04,gcp,Web Platform,Compute Engine,42.82
+2026-09-04,gcp,Analytics,BigQuery,47.20
+2026-09-04,gcp,Compute Cluster,GKE,46.36
+2026-09-04,gcp,Storage,Cloud Storage,20.50
+2026-09-05,aws,Core Platform,EC2,47.40
+2026-09-05,aws,Data Warehouse,RDS,65.69
+2026-09-05,aws,Observability,CloudWatch,22.47
+2026-09-05,aws,ML Pipeline,S3,28.86
+2026-09-05,gcp,Web Platform,Compute Engine,41.72
+2026-09-05,gcp,Analytics,BigQuery,52.84
+2026-09-05,gcp,Compute Cluster,GKE,44.79
+2026-09-05,gcp,Storage,Cloud Storage,22.09
+2026-09-06,aws,Core Platform,EC2,46.41
+2026-09-06,aws,Data Warehouse,RDS,60.82
+2026-09-06,aws,Observability,CloudWatch,24.74
+2026-09-06,aws,ML Pipeline,S3,32.56
+2026-09-06,gcp,Web Platform,Compute Engine,41.56
+2026-09-06,gcp,Analytics,BigQuery,52.19
+2026-09-06,gcp,Compute Cluster,GKE,51.51
+2026-09-06,gcp,Storage,Cloud Storage,21.24
+2026-09-07,aws,Core Platform,EC2,51.80
+2026-09-07,aws,Data Warehouse,RDS,55.35
+2026-09-07,aws,Observability,CloudWatch,23.78
+2026-09-07,aws,ML Pipeline,S3,32.88
+2026-09-07,gcp,Web Platform,Compute Engine,39.68
+2026-09-07,gcp,Analytics,BigQuery,53.03
+2026-09-07,gcp,Compute Cluster,GKE,47.90
+2026-09-07,gcp,Storage,Cloud Storage,21.88
+2026-09-08,aws,Core Platform,EC2,60.37
+2026-09-08,aws,Data Warehouse,RDS,70.43
+2026-09-08,aws,Observability,CloudWatch,23.42
+2026-09-08,aws,ML Pipeline,S3,33.87
+2026-09-08,gcp,Web Platform,Compute Engine,50.17
+2026-09-08,gcp,Analytics,BigQuery,61.28
+2026-09-08,gcp,Compute Cluster,GKE,52.71
+2026-09-08,gcp,Storage,Cloud Storage,21.21
+2026-09-09,aws,Core Platform,EC2,61.65
+2026-09-09,aws,Data Warehouse,RDS,62.10
+2026-09-09,aws,Observability,CloudWatch,23.25
+2026-09-09,aws,ML Pipeline,S3,34.41
+2026-09-09,gcp,Web Platform,Compute Engine,50.12
+2026-09-09,gcp,Analytics,BigQuery,53.26
+2026-09-09,gcp,Compute Cluster,GKE,52.61
+2026-09-09,gcp,Storage,Cloud Storage,19.34
+2026-09-10,aws,Core Platform,EC2,51.23
+2026-09-10,aws,Data Warehouse,RDS,67.50
+2026-09-10,aws,Observability,CloudWatch,24.16
+2026-09-10,aws,ML Pipeline,S3,32.53
+2026-09-10,gcp,Web Platform,Compute Engine,43.91
+2026-09-10,gcp,Analytics,BigQuery,53.77
+2026-09-10,gcp,Compute Cluster,GKE,54.85
+2026-09-10,gcp,Storage,Cloud Storage,19.33
+2026-09-11,aws,Core Platform,EC2,54.24
+2026-09-11,aws,Data Warehouse,RDS,52.34
+2026-09-11,aws,Observability,CloudWatch,21.83
+2026-09-11,aws,ML Pipeline,S3,35.52
+2026-09-11,gcp,Web Platform,Compute Engine,38.61
+2026-09-11,gcp,Analytics,BigQuery,56.48
+2026-09-11,gcp,Compute Cluster,GKE,43.58
+2026-09-11,gcp,Storage,Cloud Storage,19.44
+2026-09-12,aws,Core Platform,EC2,47.37
+2026-09-12,aws,Data Warehouse,RDS,59.56
+2026-09-12,aws,Observability,CloudWatch,17.72
+2026-09-12,aws,ML Pipeline,S3,28.38
+2026-09-12,gcp,Web Platform,Compute Engine,41.34
+2026-09-12,gcp,Analytics,BigQuery,51.69
+2026-09-12,gcp,Compute Cluster,GKE,46.75
+2026-09-12,gcp,Storage,Cloud Storage,19.59
+2026-09-13,aws,Core Platform,EC2,44.61
+2026-09-13,aws,Data Warehouse,RDS,56.60
+2026-09-13,aws,Observability,CloudWatch,21.96
+2026-09-13,aws,ML Pipeline,S3,34.56
+2026-09-13,gcp,Web Platform,Compute Engine,44.94
+2026-09-13,gcp,Analytics,BigQuery,57.95
+2026-09-13,gcp,Compute Cluster,GKE,49.55
+2026-09-13,gcp,Storage,Cloud Storage,20.42
+2026-09-14,aws,Core Platform,EC2,50.60
+2026-09-14,aws,Data Warehouse,RDS,59.99
+2026-09-14,aws,Observability,CloudWatch,24.41
+2026-09-14,aws,ML Pipeline,S3,31.98
+2026-09-14,gcp,Web Platform,Compute Engine,46.28
+2026-09-14,gcp,Analytics,BigQuery,52.48
+2026-09-14,gcp,Compute Cluster,GKE,51.16
+2026-09-14,gcp,Storage,Cloud Storage,19.56
+2026-09-15,aws,Core Platform,EC2,56.56
+2026-09-15,aws,Data Warehouse,RDS,62.96
+2026-09-15,aws,Observability,CloudWatch,27.08
+2026-09-15,aws,ML Pipeline,S3,36.68
+2026-09-15,gcp,Web Platform,Compute Engine,41.90
+2026-09-15,gcp,Analytics,BigQuery,53.89
+2026-09-15,gcp,Compute Cluster,GKE,58.89
+2026-09-15,gcp,Storage,Cloud Storage,20.99
+2026-09-16,aws,Core Platform,EC2,49.39
+2026-09-16,aws,Data Warehouse,RDS,62.90
+2026-09-16,aws,Observability,CloudWatch,24.63
+2026-09-16,aws,ML Pipeline,S3,32.76
+2026-09-16,gcp,Web Platform,Compute Engine,46.62
+2026-09-16,gcp,Analytics,BigQuery,56.25
+2026-09-16,gcp,Compute Cluster,GKE,46.15
+2026-09-16,gcp,Storage,Cloud Storage,22.19
+2026-09-17,aws,Core Platform,EC2,49.02
+2026-09-17,aws,Data Warehouse,RDS,66.80
+2026-09-17,aws,Observability,CloudWatch,22.14
+2026-09-17,aws,ML Pipeline,S3,30.01
+2026-09-17,gcp,Web Platform,Compute Engine,49.94
+2026-09-17,gcp,Analytics,BigQuery,50.39
+2026-09-17,gcp,Compute Cluster,GKE,51.09
+2026-09-17,gcp,Storage,Cloud Storage,21.29
+2026-09-18,aws,Core Platform,EC2,48.41
+2026-09-18,aws,Data Warehouse,RDS,52.77
+2026-09-18,aws,Observability,CloudWatch,23.35
+2026-09-18,aws,ML Pipeline,S3,32.00
+2026-09-18,gcp,Web Platform,Compute Engine,48.02
+2026-09-18,gcp,Analytics,BigQuery,56.01
+2026-09-18,gcp,Compute Cluster,GKE,61.53
+2026-09-18,gcp,Storage,Cloud Storage,17.74
+2026-09-19,aws,Core Platform,EC2,48.07
+2026-09-19,aws,Data Warehouse,RDS,54.35
+2026-09-19,aws,Observability,CloudWatch,24.79
+2026-09-19,aws,ML Pipeline,S3,34.47
+2026-09-19,gcp,Web Platform,Compute Engine,45.24
+2026-09-19,gcp,Analytics,BigQuery,50.58
+2026-09-19,gcp,Compute Cluster,GKE,48.88
+2026-09-19,gcp,Storage,Cloud Storage,17.41
+2026-09-20,aws,Core Platform,EC2,54.33
+2026-09-20,aws,Data Warehouse,RDS,62.20
+2026-09-20,aws,Observability,CloudWatch,23.56
+2026-09-20,aws,ML Pipeline,S3,36.19
+2026-09-20,gcp,Web Platform,Compute Engine,45.94
+2026-09-20,gcp,Analytics,BigQuery,58.41
+2026-09-20,gcp,Compute Cluster,GKE,47.75
+2026-09-20,gcp,Storage,Cloud Storage,19.94
+2026-09-21,aws,Core Platform,EC2,52.00
+2026-09-21,aws,Data Warehouse,RDS,64.94
+2026-09-21,aws,Observability,CloudWatch,26.72
+2026-09-21,aws,ML Pipeline,S3,33.15
+2026-09-21,gcp,Web Platform,Compute Engine,46.38
+2026-09-21,gcp,Analytics,BigQuery,66.21
+2026-09-21,gcp,Compute Cluster,GKE,58.54
+2026-09-21,gcp,Storage,Cloud Storage,22.97
+2026-09-22,aws,Core Platform,EC2,53.79
+2026-09-22,aws,Data Warehouse,RDS,69.26
+2026-09-22,aws,Observability,CloudWatch,28.76
+2026-09-22,aws,ML Pipeline,S3,35.94
+2026-09-22,gcp,Web Platform,Compute Engine,52.08
+2026-09-22,gcp,Analytics,BigQuery,56.75
+2026-09-22,gcp,Compute Cluster,GKE,59.53
+2026-09-22,gcp,Storage,Cloud Storage,23.16
+2026-09-23,aws,Core Platform,EC2,52.04
+2026-09-23,aws,Data Warehouse,RDS,70.71
+2026-09-23,aws,Observability,CloudWatch,24.19
+2026-09-23,aws,ML Pipeline,S3,32.73
+2026-09-23,gcp,Web Platform,Compute Engine,49.01
+2026-09-23,gcp,Analytics,BigQuery,67.77
+2026-09-23,gcp,Compute Cluster,GKE,57.47
+2026-09-23,gcp,Storage,Cloud Storage,22.46
+2026-09-24,aws,Core Platform,EC2,50.93
+2026-09-24,aws,Data Warehouse,RDS,64.04
+2026-09-24,aws,Observability,CloudWatch,22.30
+2026-09-24,aws,ML Pipeline,S3,31.57
+2026-09-24,gcp,Web Platform,Compute Engine,50.51
+2026-09-24,gcp,Analytics,BigQuery,57.98
+2026-09-24,gcp,Compute Cluster,GKE,58.85
+2026-09-24,gcp,Storage,Cloud Storage,19.83
+2026-09-25,aws,Core Platform,EC2,50.61
+2026-09-25,aws,Data Warehouse,RDS,66.03
+2026-09-25,aws,Observability,CloudWatch,22.15
+2026-09-25,aws,ML Pipeline,S3,28.53
+2026-09-25,gcp,Web Platform,Compute Engine,49.81
+2026-09-25,gcp,Analytics,BigQuery,57.12
+2026-09-25,gcp,Compute Cluster,GKE,44.26
+2026-09-25,gcp,Storage,Cloud Storage,19.46
+2026-09-26,aws,Core Platform,EC2,48.65
+2026-09-26,aws,Data Warehouse,RDS,66.74
+2026-09-26,aws,Observability,CloudWatch,21.88
+2026-09-26,aws,ML Pipeline,S3,30.68
+2026-09-26,gcp,Web Platform,Compute Engine,42.11
+2026-09-26,gcp,Analytics,BigQuery,50.94
+2026-09-26,gcp,Compute Cluster,GKE,48.83
+2026-09-26,gcp,Storage,Cloud Storage,17.72
+2026-09-27,aws,Core Platform,EC2,47.36
+2026-09-27,aws,Data Warehouse,RDS,55.05
+2026-09-27,aws,Observability,CloudWatch,21.42
+2026-09-27,aws,ML Pipeline,S3,29.83
+2026-09-27,gcp,Web Platform,Compute Engine,43.93
+2026-09-27,gcp,Analytics,BigQuery,53.59
+2026-09-27,gcp,Compute Cluster,GKE,48.64
+2026-09-27,gcp,Storage,Cloud Storage,20.97
+2026-09-28,aws,Core Platform,EC2,53.08
+2026-09-28,aws,Data Warehouse,RDS,62.61
+2026-09-28,aws,Observability,CloudWatch,24.02
+2026-09-28,aws,ML Pipeline,S3,38.08
+2026-09-28,gcp,Web Platform,Compute Engine,48.44
+2026-09-28,gcp,Analytics,BigQuery,60.59
+2026-09-28,gcp,Compute Cluster,GKE,45.89
+2026-09-28,gcp,Storage,Cloud Storage,20.25
+2026-09-29,aws,Core Platform,EC2,47.85
+2026-09-29,aws,Data Warehouse,RDS,64.68
+2026-09-29,aws,Observability,CloudWatch,25.84
+2026-09-29,aws,ML Pipeline,S3,33.24
+2026-09-29,gcp,Web Platform,Compute Engine,51.59
+2026-09-29,gcp,Analytics,BigQuery,56.66
+2026-09-29,gcp,Compute Cluster,GKE,58.29
+2026-09-29,gcp,Storage,Cloud Storage,19.16
+2026-09-30,aws,Core Platform,EC2,55.44
+2026-09-30,aws,Data Warehouse,RDS,67.94
+2026-09-30,aws,Observability,CloudWatch,25.56
+2026-09-30,aws,ML Pipeline,S3,33.45
+2026-09-30,gcp,Web Platform,Compute Engine,56.89
+2026-09-30,gcp,Analytics,BigQuery,58.71
+2026-09-30,gcp,Compute Cluster,GKE,53.40
+2026-09-30,gcp,Storage,Cloud Storage,16.97
+2026-10-01,aws,Core Platform,EC2,61.15
+2026-10-01,aws,Data Warehouse,RDS,61.64
+2026-10-01,aws,Observability,CloudWatch,21.62
+2026-10-01,aws,ML Pipeline,S3,34.89
+2026-10-01,gcp,Web Platform,Compute Engine,53.08
+2026-10-01,gcp,Analytics,BigQuery,58.02
+2026-10-01,gcp,Compute Cluster,GKE,47.29
+2026-10-01,gcp,Storage,Cloud Storage,20.23
+2026-10-02,aws,Core Platform,EC2,50.13
+2026-10-02,aws,Data Warehouse,RDS,55.48
+2026-10-02,aws,Observability,CloudWatch,23.93
+2026-10-02,aws,ML Pipeline,S3,26.88
+2026-10-02,gcp,Web Platform,Compute Engine,48.53
+2026-10-02,gcp,Analytics,BigQuery,56.42
+2026-10-02,gcp,Compute Cluster,GKE,56.58
+2026-10-02,gcp,Storage,Cloud Storage,19.53
+2026-10-03,aws,Core Platform,EC2,43.80
+2026-10-03,aws,Data Warehouse,RDS,55.52
+2026-10-03,aws,Observability,CloudWatch,22.37
+2026-10-03,aws,ML Pipeline,S3,32.37
+2026-10-03,gcp,Web Platform,Compute Engine,48.19
+2026-10-03,gcp,Analytics,BigQuery,46.74
+2026-10-03,gcp,Compute Cluster,GKE,48.56
+2026-10-03,gcp,Storage,Cloud Storage,20.61
+2026-10-04,aws,Core Platform,EC2,56.12
+2026-10-04,aws,Data Warehouse,RDS,67.18
+2026-10-04,aws,Observability,CloudWatch,22.48
+2026-10-04,aws,ML Pipeline,S3,35.54
+2026-10-04,gcp,Web Platform,Compute Engine,50.77
+2026-10-04,gcp,Analytics,BigQuery,58.93
+2026-10-04,gcp,Compute Cluster,GKE,53.79
+2026-10-04,gcp,Storage,Cloud Storage,21.43
+2026-10-05,aws,Core Platform,EC2,50.39
+2026-10-05,aws,Data Warehouse,RDS,56.70
+2026-10-05,aws,Observability,CloudWatch,25.70
+2026-10-05,aws,ML Pipeline,S3,33.97
+2026-10-05,gcp,Web Platform,Compute Engine,47.50
+2026-10-05,gcp,Analytics,BigQuery,54.95
+2026-10-05,gcp,Compute Cluster,GKE,52.44
+2026-10-05,gcp,Storage,Cloud Storage,21.62
+2026-10-06,aws,Core Platform,EC2,51.53
+2026-10-06,aws,Data Warehouse,RDS,64.79
+2026-10-06,aws,Observability,CloudWatch,25.13
+2026-10-06,aws,ML Pipeline,S3,35.10
+2026-10-06,gcp,Web Platform,Compute Engine,47.06
+2026-10-06,gcp,Analytics,BigQuery,61.86
+2026-10-06,gcp,Compute Cluster,GKE,61.79
+2026-10-06,gcp,Storage,Cloud Storage,20.77
+2026-10-07,aws,Core Platform,EC2,59.98
+2026-10-07,aws,Data Warehouse,RDS,67.79
+2026-10-07,aws,Observability,CloudWatch,20.16
+2026-10-07,aws,ML Pipeline,S3,32.76
+2026-10-07,gcp,Web Platform,Compute Engine,47.68
+2026-10-07,gcp,Analytics,BigQuery,61.44
+2026-10-07,gcp,Compute Cluster,GKE,54.92
+2026-10-07,gcp,Storage,Cloud Storage,21.77
+2026-10-08,aws,Core Platform,EC2,55.94
+2026-10-08,aws,Data Warehouse,RDS,57.94
+2026-10-08,aws,Observability,CloudWatch,22.22
+2026-10-08,aws,ML Pipeline,S3,30.41
+2026-10-08,gcp,Web Platform,Compute Engine,47.59
+2026-10-08,gcp,Analytics,BigQuery,55.70
+2026-10-08,gcp,Compute Cluster,GKE,52.59
+2026-10-08,gcp,Storage,Cloud Storage,19.29
+2026-10-09,aws,Core Platform,EC2,54.00
+2026-10-09,aws,Data Warehouse,RDS,62.16
+2026-10-09,aws,Observability,CloudWatch,24.76
+2026-10-09,aws,ML Pipeline,S3,33.71
+2026-10-09,gcp,Web Platform,Compute Engine,46.23
+2026-10-09,gcp,Analytics,BigQuery,55.86
+2026-10-09,gcp,Compute Cluster,GKE,52.10
+2026-10-09,gcp,Storage,Cloud Storage,18.91
+2026-10-10,aws,Core Platform,EC2,53.37
+2026-10-10,aws,Data Warehouse,RDS,64.01
+2026-10-10,aws,Observability,CloudWatch,25.41
+2026-10-10,aws,ML Pipeline,S3,32.84
+2026-10-10,gcp,Web Platform,Compute Engine,45.04
+2026-10-10,gcp,Analytics,BigQuery,53.95
+2026-10-10,gcp,Compute Cluster,GKE,50.14
+2026-10-10,gcp,Storage,Cloud Storage,20.89
+2026-10-11,aws,Core Platform,EC2,49.22
+2026-10-11,aws,Data Warehouse,RDS,58.33
+2026-10-11,aws,Observability,CloudWatch,26.15
+2026-10-11,aws,ML Pipeline,S3,34.79
+2026-10-11,gcp,Web Platform,Compute Engine,44.64
+2026-10-11,gcp,Analytics,BigQuery,56.98
+2026-10-11,gcp,Compute Cluster,GKE,52.77
+2026-10-11,gcp,Storage,Cloud Storage,21.50
+2026-10-12,aws,Core Platform,EC2,51.47
+2026-10-12,aws,Data Warehouse,RDS,57.13
+2026-10-12,aws,Observability,CloudWatch,24.67
+2026-10-12,aws,ML Pipeline,S3,33.41
+2026-10-12,gcp,Web Platform,Compute Engine,46.93
+2026-10-12,gcp,Analytics,BigQuery,52.26
+2026-10-12,gcp,Compute Cluster,GKE,58.35
+2026-10-12,gcp,Storage,Cloud Storage,23.19
+2026-10-13,aws,Core Platform,EC2,54.76
+2026-10-13,aws,Data Warehouse,RDS,63.94
+2026-10-13,aws,Observability,CloudWatch,26.13
+2026-10-13,aws,ML Pipeline,S3,31.91
+2026-10-13,gcp,Web Platform,Compute Engine,44.74
+2026-10-13,gcp,Analytics,BigQuery,58.14
+2026-10-13,gcp,Compute Cluster,GKE,57.93
+2026-10-13,gcp,Storage,Cloud Storage,22.31
+2026-10-14,aws,Core Platform,EC2,50.71
+2026-10-14,aws,Data Warehouse,RDS,64.92
+2026-10-14,aws,Observability,CloudWatch,24.42
+2026-10-14,aws,ML Pipeline,S3,33.19
+2026-10-14,gcp,Web Platform,Compute Engine,49.64
+2026-10-14,gcp,Analytics,BigQuery,57.92
+2026-10-14,gcp,Compute Cluster,GKE,60.39
+2026-10-14,gcp,Storage,Cloud Storage,22.80
+2026-10-15,aws,Core Platform,EC2,55.22
+2026-10-15,aws,Data Warehouse,RDS,63.51
+2026-10-15,aws,Observability,CloudWatch,22.86
+2026-10-15,aws,ML Pipeline,S3,32.01
+2026-10-15,gcp,Web Platform,Compute Engine,42.70
+2026-10-15,gcp,Analytics,BigQuery,67.38
+2026-10-15,gcp,Compute Cluster,GKE,50.09
+2026-10-15,gcp,Storage,Cloud Storage,20.60
+2026-10-16,aws,Core Platform,EC2,49.10
+2026-10-16,aws,Data Warehouse,RDS,58.61
+2026-10-16,aws,Observability,CloudWatch,22.46
+2026-10-16,aws,ML Pipeline,S3,29.07
+2026-10-16,gcp,Web Platform,Compute Engine,42.12
+2026-10-16,gcp,Analytics,BigQuery,49.54
+2026-10-16,gcp,Compute Cluster,GKE,51.57
+2026-10-16,gcp,Storage,Cloud Storage,19.38
+2026-10-17,aws,Core Platform,EC2,46.65
+2026-10-17,aws,Data Warehouse,RDS,59.76
+2026-10-17,aws,Observability,CloudWatch,22.49
+2026-10-17,aws,ML Pipeline,S3,35.51
+2026-10-17,gcp,Web Platform,Compute Engine,42.65
+2026-10-17,gcp,Analytics,BigQuery,54.55
+2026-10-17,gcp,Compute Cluster,GKE,47.57
+2026-10-17,gcp,Storage,Cloud Storage,21.40
+2026-10-18,aws,Core Platform,EC2,48.21
+2026-10-18,aws,Data Warehouse,RDS,62.39
+2026-10-18,aws,Observability,CloudWatch,24.86
+2026-10-18,aws,ML Pipeline,S3,34.57
+2026-10-18,gcp,Web Platform,Compute Engine,44.98
+2026-10-18,gcp,Analytics,BigQuery,54.05
+2026-10-18,gcp,Compute Cluster,GKE,58.94
+2026-10-18,gcp,Storage,Cloud Storage,22.73
+2026-10-19,aws,Core Platform,EC2,53.56
+2026-10-19,aws,Data Warehouse,RDS,59.18
+2026-10-19,aws,Observability,CloudWatch,23.75
+2026-10-19,aws,ML Pipeline,S3,34.84
+2026-10-19,gcp,Web Platform,Compute Engine,45.78
+2026-10-19,gcp,Analytics,BigQuery,60.18
+2026-10-19,gcp,Compute Cluster,GKE,53.66
+2026-10-19,gcp,Storage,Cloud Storage,24.02
+2026-10-20,aws,Core Platform,EC2,54.41
+2026-10-20,aws,Data Warehouse,RDS,57.95
+2026-10-20,aws,Observability,CloudWatch,25.42
+2026-10-20,aws,ML Pipeline,S3,30.52
+2026-10-20,gcp,Web Platform,Compute Engine,46.35
+2026-10-20,gcp,Analytics,BigQuery,58.65
+2026-10-20,gcp,Compute Cluster,GKE,56.11
+2026-10-20,gcp,Storage,Cloud Storage,22.01
+2026-10-21,aws,Core Platform,EC2,53.82
+2026-10-21,aws,Data Warehouse,RDS,64.21
+2026-10-21,aws,Observability,CloudWatch,28.35
+2026-10-21,aws,ML Pipeline,S3,38.34
+2026-10-21,gcp,Web Platform,Compute Engine,45.81
+2026-10-21,gcp,Analytics,BigQuery,65.90
+2026-10-21,gcp,Compute Cluster,GKE,51.47
+2026-10-21,gcp,Storage,Cloud Storage,20.63
+2026-10-22,aws,Core Platform,EC2,59.32
+2026-10-22,aws,Data Warehouse,RDS,55.18
+2026-10-22,aws,Observability,CloudWatch,25.62
+2026-10-22,aws,ML Pipeline,S3,31.00
+2026-10-22,gcp,Web Platform,Compute Engine,47.89
+2026-10-22,gcp,Analytics,BigQuery,58.22
+2026-10-22,gcp,Compute Cluster,GKE,61.09
+2026-10-22,gcp,Storage,Cloud Storage,19.60
+2026-10-23,aws,Core Platform,EC2,51.51
+2026-10-23,aws,Data Warehouse,RDS,64.42
+2026-10-23,aws,Observability,CloudWatch,23.32
+2026-10-23,aws,ML Pipeline,S3,30.85
+2026-10-23,gcp,Web Platform,Compute Engine,46.18
+2026-10-23,gcp,Analytics,BigQuery,56.81
+2026-10-23,gcp,Compute Cluster,GKE,55.83
+2026-10-23,gcp,Storage,Cloud Storage,18.75
+2026-10-24,aws,Core Platform,EC2,48.98
+2026-10-24,aws,Data Warehouse,RDS,62.25
+2026-10-24,aws,Observability,CloudWatch,23.32
+2026-10-24,aws,ML Pipeline,S3,32.43
+2026-10-24,gcp,Web Platform,Compute Engine,45.15
+2026-10-24,gcp,Analytics,BigQuery,53.11
+2026-10-24,gcp,Compute Cluster,GKE,49.79
+2026-10-24,gcp,Storage,Cloud Storage,20.69
+2026-10-25,aws,Core Platform,EC2,47.65
+2026-10-25,aws,Data Warehouse,RDS,67.40
+2026-10-25,aws,Observability,CloudWatch,24.74
+2026-10-25,aws,ML Pipeline,S3,31.31
+2026-10-25,gcp,Web Platform,Compute Engine,46.81
+2026-10-25,gcp,Analytics,BigQuery,57.78
+2026-10-25,gcp,Compute Cluster,GKE,57.02
+2026-10-25,gcp,Storage,Cloud Storage,22.51
+2026-10-26,aws,Core Platform,EC2,52.60
+2026-10-26,aws,Data Warehouse,RDS,62.76
+2026-10-26,aws,Observability,CloudWatch,24.48
+2026-10-26,aws,ML Pipeline,S3,33.20
+2026-10-26,gcp,Web Platform,Compute Engine,45.93
+2026-10-26,gcp,Analytics,BigQuery,61.13
+2026-10-26,gcp,Compute Cluster,GKE,56.81
+2026-10-26,gcp,Storage,Cloud Storage,21.04
+2026-10-27,aws,Core Platform,EC2,53.76
+2026-10-27,aws,Data Warehouse,RDS,69.61
+2026-10-27,aws,Observability,CloudWatch,25.12
+2026-10-27,aws,ML Pipeline,S3,33.28
+2026-10-27,gcp,Web Platform,Compute Engine,50.08
+2026-10-27,gcp,Analytics,BigQuery,61.03
+2026-10-27,gcp,Compute Cluster,GKE,53.82
+2026-10-27,gcp,Storage,Cloud Storage,23.05
+2026-10-28,aws,Core Platform,EC2,60.41
+2026-10-28,aws,Data Warehouse,RDS,67.96
+2026-10-28,aws,Observability,CloudWatch,25.65
+2026-10-28,aws,ML Pipeline,S3,35.75
+2026-10-28,gcp,Web Platform,Compute Engine,51.19
+2026-10-28,gcp,Analytics,BigQuery,65.42
+2026-10-28,gcp,Compute Cluster,GKE,62.74
+2026-10-28,gcp,Storage,Cloud Storage,21.30
+2026-10-29,aws,Core Platform,EC2,57.41
+2026-10-29,aws,Data Warehouse,RDS,68.82
+2026-10-29,aws,Observability,CloudWatch,23.68
+2026-10-29,aws,ML Pipeline,S3,30.46
+2026-10-29,gcp,Web Platform,Compute Engine,52.95
+2026-10-29,gcp,Analytics,BigQuery,53.35
+2026-10-29,gcp,Compute Cluster,GKE,60.19
+2026-10-29,gcp,Storage,Cloud Storage,21.29
+2026-10-30,aws,Core Platform,EC2,53.98
+2026-10-30,aws,Data Warehouse,RDS,62.23
+2026-10-30,aws,Observability,CloudWatch,25.78
+2026-10-30,aws,ML Pipeline,S3,29.87
+2026-10-30,gcp,Web Platform,Compute Engine,44.17
+2026-10-30,gcp,Analytics,BigQuery,54.38
+2026-10-30,gcp,Compute Cluster,GKE,50.68
+2026-10-30,gcp,Storage,Cloud Storage,18.23
+2026-10-31,aws,Core Platform,EC2,52.28
+2026-10-31,aws,Data Warehouse,RDS,61.24
+2026-10-31,aws,Observability,CloudWatch,21.75
+2026-10-31,aws,ML Pipeline,S3,35.52
+2026-10-31,gcp,Web Platform,Compute Engine,42.18
+2026-10-31,gcp,Analytics,BigQuery,50.78
+2026-10-31,gcp,Compute Cluster,GKE,52.40
+2026-10-31,gcp,Storage,Cloud Storage,19.45
+2026-11-01,aws,Core Platform,EC2,53.78
+2026-11-01,aws,Data Warehouse,RDS,59.51
+2026-11-01,aws,Observability,CloudWatch,22.13
+2026-11-01,aws,ML Pipeline,S3,32.22
+2026-11-01,gcp,Web Platform,Compute Engine,44.82
+2026-11-01,gcp,Analytics,BigQuery,58.49
+2026-11-01,gcp,Compute Cluster,GKE,51.19
+2026-11-01,gcp,Storage,Cloud Storage,21.63
+2026-11-02,aws,Core Platform,EC2,56.75
+2026-11-02,aws,Data Warehouse,RDS,69.13
+2026-11-02,aws,Observability,CloudWatch,26.24
+2026-11-02,aws,ML Pipeline,S3,36.92
+2026-11-02,gcp,Web Platform,Compute Engine,51.42
+2026-11-02,gcp,Analytics,BigQuery,57.09
+2026-11-02,gcp,Compute Cluster,GKE,54.26
+2026-11-02,gcp,Storage,Cloud Storage,18.97
+2026-11-03,aws,Core Platform,EC2,58.00
+2026-11-03,aws,Data Warehouse,RDS,63.77
+2026-11-03,aws,Observability,CloudWatch,25.96
+2026-11-03,aws,ML Pipeline,S3,36.79
+2026-11-03,gcp,Web Platform,Compute Engine,46.51
+2026-11-03,gcp,Analytics,BigQuery,56.83
+2026-11-03,gcp,Compute Cluster,GKE,55.06
+2026-11-03,gcp,Storage,Cloud Storage,21.07
+2026-11-04,aws,Core Platform,EC2,57.97
+2026-11-04,aws,Data Warehouse,RDS,61.20
+2026-11-04,aws,Observability,CloudWatch,24.92
+2026-11-04,aws,ML Pipeline,S3,30.88
+2026-11-04,gcp,Web Platform,Compute Engine,44.18
+2026-11-04,gcp,Analytics,BigQuery,63.18
+2026-11-04,gcp,Compute Cluster,GKE,50.63
+2026-11-04,gcp,Storage,Cloud Storage,20.48
+2026-11-05,aws,Core Platform,EC2,50.43
+2026-11-05,aws,Data Warehouse,RDS,57.61
+2026-11-05,aws,Observability,CloudWatch,23.12
+2026-11-05,aws,ML Pipeline,S3,32.32
+2026-11-05,gcp,Web Platform,Compute Engine,52.94
+2026-11-05,gcp,Analytics,BigQuery,59.54
+2026-11-05,gcp,Compute Cluster,GKE,51.97
+2026-11-05,gcp,Storage,Cloud Storage,21.36
+2026-11-06,aws,Core Platform,EC2,56.58
+2026-11-06,aws,Data Warehouse,RDS,61.94
+2026-11-06,aws,Observability,CloudWatch,22.20
+2026-11-06,aws,ML Pipeline,S3,34.50
+2026-11-06,gcp,Web Platform,Compute Engine,52.69
+2026-11-06,gcp,Analytics,BigQuery,57.39
+2026-11-06,gcp,Compute Cluster,GKE,56.64
+2026-11-06,gcp,Storage,Cloud Storage,21.03
+2026-11-07,aws,Core Platform,EC2,53.74
+2026-11-07,aws,Data Warehouse,RDS,54.86
+2026-11-07,aws,Observability,CloudWatch,21.11
+2026-11-07,aws,ML Pipeline,S3,32.80
+2026-11-07,gcp,Web Platform,Compute Engine,40.68
+2026-11-07,gcp,Analytics,BigQuery,51.79
+2026-11-07,gcp,Compute Cluster,GKE,53.54
+2026-11-07,gcp,Storage,Cloud Storage,19.29
+2026-11-08,aws,Core Platform,EC2,53.06
+2026-11-08,aws,Data Warehouse,RDS,55.10
+2026-11-08,aws,Observability,CloudWatch,22.90
+2026-11-08,aws,ML Pipeline,S3,36.88
+2026-11-08,gcp,Web Platform,Compute Engine,46.56
+2026-11-08,gcp,Analytics,BigQuery,56.14
+2026-11-08,gcp,Compute Cluster,GKE,58.53
+2026-11-08,gcp,Storage,Cloud Storage,22.98
+2026-11-09,aws,Core Platform,EC2,50.31
+2026-11-09,aws,Data Warehouse,RDS,68.67
+2026-11-09,aws,Observability,CloudWatch,23.88
+2026-11-09,aws,ML Pipeline,S3,36.23
+2026-11-09,gcp,Web Platform,Compute Engine,47.84
+2026-11-09,gcp,Analytics,BigQuery,61.73
+2026-11-09,gcp,Compute Cluster,GKE,51.34
+2026-11-09,gcp,Storage,Cloud Storage,22.88
+2026-11-10,aws,Core Platform,EC2,57.30
+2026-11-10,aws,Data Warehouse,RDS,68.85
+2026-11-10,aws,Observability,CloudWatch,25.21
+2026-11-10,aws,ML Pipeline,S3,39.24
+2026-11-10,gcp,Web Platform,Compute Engine,47.35
+2026-11-10,gcp,Analytics,BigQuery,64.11
+2026-11-10,gcp,Compute Cluster,GKE,180.54
+2026-11-10,gcp,Storage,Cloud Storage,20.52
+2026-11-11,aws,Core Platform,EC2,57.25
+2026-11-11,aws,Data Warehouse,RDS,65.97
+2026-11-11,aws,Observability,CloudWatch,24.68
+2026-11-11,aws,ML Pipeline,S3,34.26
+2026-11-11,gcp,Web Platform,Compute Engine,49.19
+2026-11-11,gcp,Analytics,BigQuery,53.92
+2026-11-11,gcp,Compute Cluster,GKE,62.45
+2026-11-11,gcp,Storage,Cloud Storage,20.44
+2026-11-12,aws,Core Platform,EC2,51.71
+2026-11-12,aws,Data Warehouse,RDS,67.54
+2026-11-12,aws,Observability,CloudWatch,25.21
+2026-11-12,aws,ML Pipeline,S3,36.08
+2026-11-12,gcp,Web Platform,Compute Engine,53.18
+2026-11-12,gcp,Analytics,BigQuery,56.18
+2026-11-12,gcp,Compute Cluster,GKE,50.41
+2026-11-12,gcp,Storage,Cloud Storage,22.29
+2026-11-13,aws,Core Platform,EC2,54.06
+2026-11-13,aws,Data Warehouse,RDS,58.90
+2026-11-13,aws,Observability,CloudWatch,21.52
+2026-11-13,aws,ML Pipeline,S3,36.26
+2026-11-13,gcp,Web Platform,Compute Engine,47.77
+2026-11-13,gcp,Analytics,BigQuery,50.00
+2026-11-13,gcp,Compute Cluster,GKE,54.88
+2026-11-13,gcp,Storage,Cloud Storage,18.64
+2026-11-14,aws,Core Platform,EC2,48.20
+2026-11-14,aws,Data Warehouse,RDS,54.97
+2026-11-14,aws,Observability,CloudWatch,22.53
+2026-11-14,aws,ML Pipeline,S3,32.20
+2026-11-14,gcp,Web Platform,Compute Engine,42.80
+2026-11-14,gcp,Analytics,BigQuery,56.65
+2026-11-14,gcp,Compute Cluster,GKE,53.34
+2026-11-14,gcp,Storage,Cloud Storage,21.72
+2026-11-15,aws,Core Platform,EC2,53.87
+2026-11-15,aws,Data Warehouse,RDS,59.59
+2026-11-15,aws,Observability,CloudWatch,24.63
+2026-11-15,aws,ML Pipeline,S3,36.91
+2026-11-15,gcp,Web Platform,Compute Engine,50.06
+2026-11-15,gcp,Analytics,BigQuery,58.96
+2026-11-15,gcp,Compute Cluster,GKE,59.48
+2026-11-15,gcp,Storage,Cloud Storage,23.31
+2026-11-16,aws,Core Platform,EC2,56.21
+2026-11-16,aws,Data Warehouse,RDS,56.89
+2026-11-16,aws,Observability,CloudWatch,27.29
+2026-11-16,aws,ML Pipeline,S3,37.76
+2026-11-16,gcp,Web Platform,Compute Engine,47.29
+2026-11-16,gcp,Analytics,BigQuery,56.70
+2026-11-16,gcp,Compute Cluster,GKE,55.90
+2026-11-16,gcp,Storage,Cloud Storage,23.44
+2026-11-17,aws,Core Platform,EC2,57.95
+2026-11-17,aws,Data Warehouse,RDS,60.42
+2026-11-17,aws,Observability,CloudWatch,26.91
+2026-11-17,aws,ML Pipeline,S3,36.26
+2026-11-17,gcp,Web Platform,Compute Engine,46.19
+2026-11-17,gcp,Analytics,BigQuery,62.62
+2026-11-17,gcp,Compute Cluster,GKE,57.83
+2026-11-17,gcp,Storage,Cloud Storage,22.08
+2026-11-18,aws,Core Platform,EC2,52.88
+2026-11-18,aws,Data Warehouse,RDS,222.01
+2026-11-18,aws,Observability,CloudWatch,26.18
+2026-11-18,aws,ML Pipeline,S3,33.95
+2026-11-18,gcp,Web Platform,Compute Engine,47.14
+2026-11-18,gcp,Analytics,BigQuery,60.47
+2026-11-18,gcp,Compute Cluster,GKE,59.88
+2026-11-18,gcp,Storage,Cloud Storage,20.87
+2026-11-19,aws,Core Platform,EC2,56.01
+2026-11-19,aws,Data Warehouse,RDS,61.45
+2026-11-19,aws,Observability,CloudWatch,29.58
+2026-11-19,aws,ML Pipeline,S3,32.66
+2026-11-19,gcp,Web Platform,Compute Engine,46.14
+2026-11-19,gcp,Analytics,BigQuery,59.98
+2026-11-19,gcp,Compute Cluster,GKE,52.68
+2026-11-19,gcp,Storage,Cloud Storage,22.47
+2026-11-20,aws,Core Platform,EC2,58.07
+2026-11-20,aws,Data Warehouse,RDS,60.77
+2026-11-20,aws,Observability,CloudWatch,24.45
+2026-11-20,aws,ML Pipeline,S3,32.52
+2026-11-20,gcp,Web Platform,Compute Engine,46.57
+2026-11-20,gcp,Analytics,BigQuery,62.16
+2026-11-20,gcp,Compute Cluster,GKE,56.99
+2026-11-20,gcp,Storage,Cloud Storage,19.41
+2026-11-21,aws,Core Platform,EC2,55.74
+2026-11-21,aws,Data Warehouse,RDS,66.18
+2026-11-21,aws,Observability,CloudWatch,24.89
+2026-11-21,aws,ML Pipeline,S3,32.47
+2026-11-21,gcp,Web Platform,Compute Engine,45.57
+2026-11-21,gcp,Analytics,BigQuery,53.23
+2026-11-21,gcp,Compute Cluster,GKE,55.36
+2026-11-21,gcp,Storage,Cloud Storage,20.36
+2026-11-22,aws,Core Platform,EC2,44.02
+2026-11-22,aws,Data Warehouse,RDS,67.19
+2026-11-22,aws,Observability,CloudWatch,25.33
+2026-11-22,aws,ML Pipeline,S3,37.79
+2026-11-22,gcp,Web Platform,Compute Engine,45.73
+2026-11-22,gcp,Analytics,BigQuery,58.53
+2026-11-22,gcp,Compute Cluster,GKE,59.77
+2026-11-22,gcp,Storage,Cloud Storage,22.19
+2026-11-23,aws,Core Platform,EC2,55.14
+2026-11-23,aws,Data Warehouse,RDS,80.67
+2026-11-23,aws,Observability,CloudWatch,25.92
+2026-11-23,aws,ML Pipeline,S3,37.08
+2026-11-23,gcp,Web Platform,Compute Engine,53.95
+2026-11-23,gcp,Analytics,BigQuery,57.69
+2026-11-23,gcp,Compute Cluster,GKE,54.41
+2026-11-23,gcp,Storage,Cloud Storage,20.39
+2026-11-24,aws,Core Platform,EC2,58.74
+2026-11-24,aws,Data Warehouse,RDS,72.06
+2026-11-24,aws,Observability,CloudWatch,28.06
+2026-11-24,aws,ML Pipeline,S3,33.64
+2026-11-24,gcp,Web Platform,Compute Engine,54.19
+2026-11-24,gcp,Analytics,BigQuery,68.08
+2026-11-24,gcp,Compute Cluster,GKE,59.24
+2026-11-24,gcp,Storage,Cloud Storage,22.66
+2026-11-25,aws,Core Platform,EC2,60.20
+2026-11-25,aws,Data Warehouse,RDS,70.81
+2026-11-25,aws,Observability,CloudWatch,27.35
+2026-11-25,aws,ML Pipeline,S3,33.17
+2026-11-25,gcp,Web Platform,Compute Engine,51.08
+2026-11-25,gcp,Analytics,BigQuery,58.12
+2026-11-25,gcp,Compute Cluster,GKE,60.88
+2026-11-25,gcp,Storage,Cloud Storage,22.63
+2026-11-26,aws,Core Platform,EC2,55.97
+2026-11-26,aws,Data Warehouse,RDS,67.92
+2026-11-26,aws,Observability,CloudWatch,22.49
+2026-11-26,aws,ML Pipeline,S3,35.77
+2026-11-26,gcp,Web Platform,Compute Engine,48.93
+2026-11-26,gcp,Analytics,BigQuery,61.30
+2026-11-26,gcp,Compute Cluster,GKE,59.77
+2026-11-26,gcp,Storage,Cloud Storage,19.75
+2026-11-27,aws,Core Platform,EC2,58.15
+2026-11-27,aws,Data Warehouse,RDS,64.15
+2026-11-27,aws,Observability,CloudWatch,23.98
+2026-11-27,aws,ML Pipeline,S3,33.91
+2026-11-27,gcp,Web Platform,Compute Engine,44.42
+2026-11-27,gcp,Analytics,BigQuery,60.29
+2026-11-27,gcp,Compute Cluster,GKE,53.53
+2026-11-27,gcp,Storage,Cloud Storage,21.41
+2026-11-28,aws,Core Platform,EC2,51.77
+2026-11-28,aws,Data Warehouse,RDS,60.96
+2026-11-28,aws,Observability,CloudWatch,24.32
+2026-11-28,aws,ML Pipeline,S3,32.87
+2026-11-28,gcp,Web Platform,Compute Engine,43.45
+2026-11-28,gcp,Analytics,BigQuery,56.24
+2026-11-28,gcp,Compute Cluster,GKE,57.26
+2026-11-28,gcp,Storage,Cloud Storage,20.10
+2026-11-29,aws,Core Platform,EC2,50.25
+2026-11-29,aws,Data Warehouse,RDS,66.88
+2026-11-29,aws,Observability,CloudWatch,21.57
+2026-11-29,aws,ML Pipeline,S3,29.65
+2026-11-29,gcp,Web Platform,Compute Engine,47.70
+2026-11-29,gcp,Analytics,BigQuery,58.99
+2026-11-29,gcp,Compute Cluster,GKE,55.40
+2026-11-29,gcp,Storage,Cloud Storage,19.86
+2026-11-30,aws,Core Platform,EC2,55.23
+2026-11-30,aws,Data Warehouse,RDS,60.77
+2026-11-30,aws,Observability,CloudWatch,25.95
+2026-11-30,aws,ML Pipeline,S3,32.05
+2026-11-30,gcp,Web Platform,Compute Engine,49.48
+2026-11-30,gcp,Analytics,BigQuery,62.02
+2026-11-30,gcp,Compute Cluster,GKE,50.48
+2026-11-30,gcp,Storage,Cloud Storage,21.20
